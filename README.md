@@ -15,7 +15,7 @@ I'm currently using a **very good** code editor – **[Lumide](https://lumide.de
 
 If you find yourself struggling with a _**V**ery **S**low Code_ editor that eats all your RAM, [give Lumide a try!](https://lumide.dev)
 
-<a href="https://lumide.dev"><img src="assets/images/projects/lumide.webp" alt="Lumide with code, a running Flutter app and a coding agent side by side" width="68%" /></a>
+<a href="https://lumide.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/images/projects/lumide-dark.webp" /><img src="assets/images/projects/lumide-light.webp" alt="Lumide with code, a running Flutter app and a coding agent side by side" width="68%" /></picture></a>
 
 ### 📱 Things I made
 
