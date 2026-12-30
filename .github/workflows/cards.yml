@@ -1,0 +1,39 @@
+name: Update stats cards
+on:
+  schedule:
+    # Runs every day at 02:30 UTC, clear of the blog workflow
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/cards.yml'
+
+permissions:
+  contents: write
+
+concurrency: stats-cards
+
+jobs:
+  cards:
+    name: Update stats cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw the cards
+        run: python3 scripts/cards.py
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+      - name: Save what changed
+        # Also when one of the two services failed, so the other card still updates
+        if: ${{ !cancelled() }}
+        run: |
+          git add assets/stats
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "📊 Updated stats cards"
+          git pull --rebase
+          git push

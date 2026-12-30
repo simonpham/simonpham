@@ -1,9 +1,11 @@
 <a href="https://simon.sofluffy.io"><img src="assets/images/simon-rope.webp" alt="Simon in a red panda hat, hanging from a long rope and waving" width="25%" align="right" /></a>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/images/hi-dark.webp" />
   <img src="assets/images/hi-light.webp" alt="Hi, I’m Simon, maker of Lumide" width="60%" />
 </picture>
+</p>
 
 **[Website](https://simon.sofluffy.io)** • **[X](https://x.com/simonpham1999)** • **[LinkedIn](https://www.linkedin.com/in/simonphamvn)** • **[Sponsor](https://github.com/sponsors/simonpham)** • **[hi@sofluffy.io](mailto:hi@sofluffy.io)**
 
@@ -40,20 +42,11 @@ If you find yourself struggling with a _**V**ery **S**low Code_ editor that eats
 ### 💻 Coding stats
 
 <p align="center">
-  <img src="assets/images/simon-3d.webp" alt="3D Simon in a red panda hat, glancing at the stats and grinning" height="195" />
-  <img src="https://github-readme-stats-obu2qdcs2.vercel.app/api?username=simonpham&show_icons=true&disable_animations=true&bg_color=fbf3e4&title_color=e06634&text_color=3a1a12&icon_color=14523c&ring_color=e06634&border_color=f3b73e" alt="Simon's GitHub stats" height="195" />
+  <img src="assets/images/simon-3d.webp" alt="3D Simon in a red panda hat, amazed by the stats, then making a peace sign" width="200" height="200" /><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/github-dark.svg" /><img src="assets/stats/github-light.svg" alt="GitHub stats: commits, pull requests, issues, stars, and contributions in the last year" width="640" height="200" /></picture>
 </p>
 
 ### 💬 What I'm currently doing
 
-<!--START_SECTION:waka-->
-
-```txt
-Total Time: 158 hrs 52 mins
-
-Dart                       64 hrs 35 mins        🦊🦊🦊🦊🦊🦊🦊🦊🦊🦊🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾   40.66 %
-Markdown                   28 hrs 58 mins        🦊🦊🦊🦊🦊🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾   18.24 %
-Other                      17 hrs 4 mins         🦊🦊🦊🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾🐾   10.75 %
-```
-
-<!--END_SECTION:waka-->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/coding-dark.svg" /><img src="assets/stats/coding-light.svg" alt="Hours coded in the last 30 days, by language, from WakaTime" width="840" /></picture>
+</p>
