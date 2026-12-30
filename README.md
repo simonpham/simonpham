@@ -1,23 +1,31 @@
-## WELCOME TO MY PROFILE 😊
-<div>
-  <img src="assets/images/hi_100.gif" alt="Hi!" width="100" height="100" />
-</div>
+<a href="https://simon.sofluffy.io"><img src="assets/images/simon-rope.webp" alt="Simon in a red panda hat, hanging from a long rope and waving" width="25%" align="right" /></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/hi-dark.webp" />
+  <img src="assets/images/hi-light.webp" alt="Hi, I’m Simon, maker of Lumide" width="60%" />
+</picture>
+
+**[Website](https://simon.sofluffy.io)** • **[X](https://x.com/simonpham1999)** • **[LinkedIn](https://www.linkedin.com/in/simonphamvn)** • **[Sponsor](https://github.com/sponsors/simonpham)** • **[hi@sofluffy.io](mailto:hi@sofluffy.io)**
 
 ### 🦊 Hi there!
+
 I'm currently using a **very good** code editor – **[Lumide](https://lumide.dev)** to build a **very good** code editor – **[Lumide](https://lumide.dev)**. Powered by [Flutter](https://flutter.dev), ***99.1% pure*** (other 0.9% are 🦊 magic).
 
-If you find yourself struggling with a _**V**ery **S**low Code_ editor that eats all your RAM, [give Lumide a try!](http://lumide.dev/download)
+If you find yourself struggling with a _**V**ery **S**low Code_ editor that eats all your RAM, [give Lumide a try!](https://lumide.dev)
 
-### 💻 Coding stats
+<a href="https://lumide.dev"><img src="assets/images/projects/lumide.webp" alt="Lumide with code, a running Flutter app and a coding agent side by side" width="68%" /></a>
 
-![](https://raw.githubusercontent.com/simonpham/simonpham/master/assets/images/5kiur.gif) ![Simon's GitHub Stats](https://github-readme-stats-obu2qdcs2.vercel.app/api?username=simonpham) ![](https://raw.githubusercontent.com/simonpham/simonpham/master/assets/images/6kiur.gif)
+### 📱 Things I made
 
-### 📱 See my apps & projects
+<a href="https://ferret.sofluffy.io"><img src="assets/images/projects/ferret.webp" alt="Ferret on a Mac, showing connected devices" width="33.5%" /></a> <a href="https://mcu.sofluffy.io"><img src="assets/images/projects/converter.webp" alt="Media Converter Ultimate: choosing a format, picking files and the job list" width="33.5%" /></a>
+<a href="https://github.com/simonpham/free_file"><img src="assets/images/projects/freefile.webp" alt="Free File in dark mode" width="33.5%" /></a> <a href="https://littlecorner.sofluffy.io/"><img src="assets/images/projects/corner.webp" alt="Little Corner: mood calendar, diary and challenges" width="33.5%" /></a>
 
-- **Featured: [Lumide](https://lumide.dev) — The Agent-Native IDE**
-- [App Store](https://apps.apple.com/ge/developer/cuong-pham/id1633011944) 🍎 [Little Corner: Daily Journal](https://apps.apple.com/ge/app/little-corner-daily-journal/id1633011942)
-- [Play Store](https://play.google.com/store/apps/dev?id=8748015601074315583) 🤖 [Little Corner: Daily Journal](https://play.google.com/store/apps/details?id=com.github.simonpham.littlecorner) • [Media Converter Pro](https://play.google.com/store/apps/details?id=com.github.khangnt.mcp) • [DevTiles: Developer Quick Settings](https://play.google.com/store/apps/details?id=com.github.simonpham.devtiles)
-- GitHub 🦊 [Lumide](https://github.com/SoFluffyOS/lumide) • [SoFluffy Chat](https://github.com/simonpham/sofluffy-chat) • [Free File](https://github.com/simonpham/free_file)
+- **[Ferret](https://ferret.sofluffy.io)** — Your phone and your computers, working as one. Share the clipboard, send files, answer calls, see your phone’s screen, or turn an old laptop into a second display. Works across Android, iPhone, Mac, Windows and Linux. Open source, with no account and no cloud.
+- **[Media Converter Ultimate](https://mcu.sofluffy.io)** — Converts video and audio on your phone, with no uploads. A rewrite of [Media Converter Pro](https://play.google.com/store/apps/details?id=com.github.khangnt.mcp).
+- **[Free File](https://github.com/simonpham/free_file)** — An open-source file manager built with Flutter, with tabs and lots of keyboard shortcuts.
+- **[Little Corner](https://littlecorner.sofluffy.io/)** — A diary for your days, moods and photos. On the [App Store](https://apps.apple.com/ge/app/little-corner-daily-journal/id1633011942) and [Google Play](https://play.google.com/store/apps/details?id=com.github.simonpham.littlecorner).
+- **Flutter packages** 🦊 [Raccoon](https://github.com/SoFluffyOS/raccoon) • [Panes](https://github.com/SoFluffyOS/panes) • [xterm2](https://github.com/SoFluffyOS/xterm2) • [Brown Fox](https://github.com/SoFluffyOS/brown_fox) • [Lumide API](https://github.com/SoFluffyOS/lumide_api) • [all on pub.dev](https://pub.dev/publishers/sofluffy.io/packages)
+- **More apps** 🐾 [SoFluffy Chat](https://github.com/simonpham/sofluffy-chat) • [DevTiles](https://github.com/simonpham/Tiles-For-Developers) • [App Store](https://apps.apple.com/ge/developer/cuong-pham/id1633011944) • [Google Play](https://play.google.com/store/apps/dev?id=8748015601074315583)
 
 ### 📘 Latest blog posts
 
@@ -27,8 +35,16 @@ If you find yourself struggling with a _**V**ery **S**low Code_ editor that eats
 - [Using SharedPreferences in Flutter effortlessly [UPDATED]](https://dev.to/simonpham/using-sharedpreferences-in-flutter-effortlessly-3e29)
 <!-- BLOG-POST-LIST:END -->
 
-### 💬 What I'm currently doing 
+<br clear="all" />
 
+### 💻 Coding stats
+
+<p align="center">
+  <img src="assets/images/simon-3d.webp" alt="3D Simon in a red panda hat, glancing at the stats and grinning" height="195" />
+  <img src="https://github-readme-stats-obu2qdcs2.vercel.app/api?username=simonpham&show_icons=true&disable_animations=true&bg_color=fbf3e4&title_color=e06634&text_color=3a1a12&icon_color=14523c&ring_color=e06634&border_color=f3b73e" alt="Simon's GitHub stats" height="195" />
+</p>
+
+### 💬 What I'm currently doing
 
 <!--START_SECTION:waka-->
 
